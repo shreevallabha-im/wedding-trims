@@ -1,0 +1,50 @@
+{
+  "output_file": "wedding_final_mix.mp3",
+  "songs": [
+    {
+      "name": "nenjikkul_paidudu_song",
+      "url": "https://youtu.be/sy_-_bczxJA?si=TG7lQnKuBrPUQzuG",
+      "start": "0:23",
+      "end": "1:16",
+      "gap_after": 0.15,
+      "fade_in": 1,
+      "fade_out": 1
+    },
+    {
+      "name": "paradesiya_song",
+      "url": "https://youtu.be/yTE0e7_9l5U?si=jzpP712u1jBj2gdW",
+      "start": "2:00",
+      "end": "3:19",
+      "gap_after": 0.15,
+      "fade_in": 1,
+      "fade_out": 2
+    },
+    {
+      "name": "vaaya_yen_veera_song",
+      "url": "https://www.youtube.com/watch?v=uwk-fMOVKRM",
+      "start": "0:12",
+      "end": "1:07",
+      "gap_after": 0.15,
+      "fade_in": 1,
+      "fade_out": 1
+    },
+    {
+      "name": "ninnindale_song",
+      "url": "https://youtu.be/TMWnFfDKFdc?si=tvCHd9O9rBtiy7AQ",
+      "start": "0:25",
+      "end": "1:24",
+      "gap_after": 0.15,
+      "fade_in": 1,
+      "fade_out": 2
+    },
+    {
+      "name": "hulala_song",
+      "url": "https://youtu.be/FQLacN03Mlw?si=TWBTFMTl3J0F8oJ8",
+      "start": "0:10",
+      "end": "1:04",
+      "gap_after": 0.15,
+      "fade_in": 1,
+      "fade_out": 1
+    }
+  ]
+}
